@@ -1,0 +1,31 @@
+[
+    {
+        "Type": "Function",
+        "Name": "main",
+        "Parameters": [],
+        "ReturnType": "Void",
+        "Body": [
+            {
+                "Type": "Let",
+                "Name": {
+                    "Type": "Identifier",
+                    "Name": "my_message"
+                },
+                "Value": {
+                    "Type": "String",
+                    "Value": "Hello from a variable!"
+                }
+            },
+            {
+                "Type": "FunctionCall",
+                "Name": "println",
+                "Arguments": [
+                    {
+                        "Type": "Identifier",
+                        "Name": "my_message"
+                    }
+                ]
+            }
+        ]
+    }
+]

@@ -1,0 +1,67 @@
+[
+    {
+        "Type": "Function",
+        "Name": "main",
+        "Parameters": [],
+        "ReturnType": "Void",
+        "Body": [
+            {
+                "Type": "For",
+                "Initializer": {
+                    "Type": "Let",
+                    "Name": {
+                        "Type": "Identifier",
+                        "Name": "i"
+                    },
+                    "Value": {
+                        "Type": "Number",
+                        "Value": 0
+                    }
+                },
+                "Condition": {
+                    "Type": "Binary",
+                    "Operator": "LessThan",
+                    "Left": {
+                        "Type": "Identifier",
+                        "Name": "i"
+                    },
+                    "Right": {
+                        "Type": "Number",
+                        "Value": 5
+                    }
+                },
+                "Post": {
+                    "Type": "Assignment",
+                    "Name": {
+                        "Type": "Identifier",
+                        "Name": "i"
+                    },
+                    "Value": {
+                        "Type": "Binary",
+                        "Operator": "Add",
+                        "Left": {
+                            "Type": "Identifier",
+                            "Name": "i"
+                        },
+                        "Right": {
+                            "Type": "Number",
+                            "Value": 1
+                        }
+                    }
+                },
+                "Body": [
+                    {
+                        "Type": "FunctionCall",
+                        "Name": "print_int",
+                        "Arguments": [
+                            {
+                                "Type": "Identifier",
+                                "Name": "i"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

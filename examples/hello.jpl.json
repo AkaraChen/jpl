@@ -1,0 +1,20 @@
+[
+    {
+        "Type": "Function",
+        "Name": "main",
+        "Parameters": [],
+        "ReturnType": "void",
+        "Body": [
+            {
+                "Type": "FunctionCall",
+                "Name": "println",
+                "Arguments": [
+                    {
+                        "Type": "String",
+                        "Value": "Hello, world!"
+                    }
+                ]
+            }
+        ]
+    }
+]

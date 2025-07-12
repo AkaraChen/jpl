@@ -1,0 +1,28 @@
+[
+    {
+        "Type": "Function",
+        "Name": "main",
+        "Parameters": [],
+        "ReturnType": "Void",
+        "Body": [
+            {
+                "Type": "FunctionCall",
+                "Name": "print_int",
+                "Arguments": [
+                    {
+                        "Type": "Binary",
+                        "Operator": "GreaterThan",
+                        "Left": {
+                            "Type": "Number",
+                            "Value": 10
+                        },
+                        "Right": {
+                            "Type": "Number",
+                            "Value": 5
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+]

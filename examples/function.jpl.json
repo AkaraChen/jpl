@@ -1,0 +1,47 @@
+[
+  {
+    "Type": "Function",
+    "Name": "print_hello",
+    "Parameters": [
+      {
+        "Type": "Identifier",
+        "Name": "name"
+      }
+    ],
+    "ReturnType": "Void",
+    "Body": [
+      {
+        "Type": "FunctionCall",
+        "Name": "println",
+        "Arguments": [
+          {
+            "Type": "String",
+            "Value": "Hello"
+          },
+          {
+            "Type": "Identifier",
+            "Name": "name"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Function",
+    "Name": "main",
+    "Parameters": [],
+    "ReturnType": "Void",
+    "Body": [
+      {
+        "Type": "FunctionCall",
+        "Name": "print_hello",
+        "Arguments": [
+          {
+            "Type": "String",
+            "Value": "World!"
+          }
+        ]
+      }
+    ]
+  }
+]

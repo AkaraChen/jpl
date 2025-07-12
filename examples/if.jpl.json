@@ -1,0 +1,49 @@
+[
+    {
+        "Type": "Function",
+        "Name": "main",
+        "Parameters": [],
+        "ReturnType": "Void",
+        "Body": [
+            {
+                "Type": "If",
+                "Condition": {
+                    "Type": "Binary",
+                    "Operator": "GreaterThan",
+                    "Left": {
+                        "Type": "Number",
+                        "Value": 10
+                    },
+                    "Right": {
+                        "Type": "Number",
+                        "Value": 5
+                    }
+                },
+                "Consequence": [
+                    {
+                        "Type": "FunctionCall",
+                        "Name": "println",
+                        "Arguments": [
+                            {
+                                "Type": "String",
+                                "Value": "Then branch"
+                            }
+                        ]
+                    }
+                ],
+                "Alternative": [
+                    {
+                        "Type": "FunctionCall",
+                        "Name": "println",
+                        "Arguments": [
+                            {
+                                "Type": "String",
+                                "Value": "Else branch"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]
