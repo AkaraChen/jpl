@@ -1,5 +1,7 @@
 # 💥 JPL - A JSON Programming Language
 
+> This whole crazy idea was inspired by the original [JPL by W1LDN16H7](https://github.com/W1LDN16H7/JPL). We saw it and thought, "This is brilliant... but what if it was written in Rust with LLVM?" And so, this beautiful monster was born.
+
 🚀 Welcome to the world’s most beautifully absurd way to write code. Yes, you read that right. We're writing code in JSON, powered by Rust and LLVM.
 
 # 👾 What is JPL?
@@ -33,22 +35,31 @@
 
 ---
 
-## 📦 Installation & Running
+## 📦 Usage
 
-This is the geek way. There is no other way.
-
+### Building from Source
 1.  **Clone this chaotic project:**
     ```sh
     git clone <YOUR_GITHUB_REPO_URL_HERE>
     cd jpl
     ```
-
-2.  **Build and run it with Cargo:**
+2.  **Build it with Cargo:**
     ```sh
-    cargo run
+    cargo build
     ```
 
-Currently, the program is hardcoded to run `examples/function.jpl.json`. To run other examples, simply change the filename in `src/main.rs`.
+### Running a JPL file
+To compile and immediately run a JPL program, use the `run` command:
+```sh
+cargo run -- run examples/function.jpl.json
+```
+
+### Compiling a JPL file
+To compile a JPL program and see the generated LLVM IR without running it, use the `compile` command:
+```sh
+cargo run -- compile examples/function.jpl.json
+```
+This will print the beautiful, glorious LLVM IR to your console.
 
 ---
 
